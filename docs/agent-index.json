@@ -1,0 +1,55 @@
+{
+  "format": "iisacc.agent-document-index",
+  "schema_version": 1,
+  "project": {
+    "id": "urn:iisacc:project:SDK%2FiiComputerHistory",
+    "name": "iiComputerHistory",
+    "root": "SDK/iiComputerHistory",
+    "kind": "scaffold"
+  },
+  "documentation_root": "docs",
+  "agent_schema": "docs/agent-document.schema.json",
+  "documents": [
+    {
+      "document_id": "urn:iisacc:document:b69c2182791d0919302c43aef19a06a4498aa014206c8cc38e827b38b10423a4",
+      "source": "AGENT.md",
+      "agent_json": "docs/Entrypoints/AGENT.agent.json",
+      "source_sha256": "de13138e176f6dcc358ac2f76e999e6cbd0b605abb09d10036a3a9d6c860c087",
+      "role": "instructions"
+    },
+    {
+      "document_id": "urn:iisacc:document:4ebe8e019f9ec54c784ef222e67a442ca7ca9e2a24ec6d75f87f357f87560fc7",
+      "source": "README.md",
+      "agent_json": "docs/Entrypoints/README.agent.json",
+      "source_sha256": "83e823497c4a73374c16cf53c059bd396dd2c98ab60564a272e5fd79a9935497",
+      "role": "overview"
+    },
+    {
+      "document_id": "urn:iisacc:document:e7ce32169750a47a7952e51f81383e8b7a3e67125e069b62a0a23c8fd5e5cc41",
+      "source": "docs/README.md",
+      "agent_json": "docs/README.agent.json",
+      "source_sha256": "26a075a3b96097cf0a62c005efbbcc453cfa60d6c0476d280e174abdd73c01ab",
+      "role": "overview"
+    },
+    {
+      "document_id": "urn:iisacc:document:225ebb778d586b6e82a4b0b43df39f6a30150c1ec1fd19763a39827099197def",
+      "source": "docs/documentation-structure.md",
+      "agent_json": "docs/documentation-structure.agent.json",
+      "source_sha256": "c5071cdb889f7ee4d24010dad42e214842108f8977693d9f22a1a4347fdcfdf5",
+      "role": "guide"
+    }
+  ],
+  "layout": {
+    "human_entry": "README.md",
+    "agent_entry": "AGENT.md",
+    "human_format": "markdown",
+    "agent_format": "structured_json",
+    "source_authority": "markdown"
+  },
+  "provenance": {
+    "generator": "workspace-docs",
+    "version": "1.0.0",
+    "profile": "lossless-blocks-v1",
+    "derived": true
+  }
+}
